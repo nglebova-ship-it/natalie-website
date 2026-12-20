@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Marie Forleo | #1 NYT Bestselling Author & Founder of B-School</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Outfit:wght@300;400;500;600;700&family=Great+Vibes&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="nav" id="top">
+      <div class="nav-inner">
+        <a class="logo" href="#top">Marie Forleo</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+          <span class="menu-toggle-bar"></span>
+          <span class="menu-toggle-bar"></span>
+          <span class="sr-only">Menu</span>
+        </button>
+        <nav class="nav-menu" id="site-menu" aria-label="Primary">
+          <a href="#hey">New Here?</a>
+          <a href="#tools">Free Tools</a>
+          <div class="nav-drop">
+            <button type="button" class="nav-drop-btn" aria-expanded="false">Shop <span aria-hidden="true">▾</span></button>
+            <div class="nav-drop-panel">
+              <a href="#bschool">B-School</a>
+              <a href="#copycure">The Copy Cure</a>
+              <a href="#timegenius">Time Genius</a>
+              <a href="#book">Everything Is Figureoutable</a>
+            </div>
+          </div>
+          <a href="#marietv">MarieTV</a>
+          <a href="#hey">About</a>
+          <div class="nav-drop">
+            <button type="button" class="nav-drop-btn" aria-expanded="false">More <span aria-hidden="true">▾</span></button>
+            <div class="nav-drop-panel">
+              <a href="#latest">The Latest</a>
+              <a href="#stories">Success Stories</a>
+              <a href="#podcast">Podcast</a>
+              <a href="#book">Oprah &amp; Marie</a>
+            </div>
+          </div>
+          <a class="btn btn-lime" href="#training">Free Training</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-label="Introduction">
+        <div class="hero-collage" aria-hidden="true">
+          <img src="/photos/DSC03910.jpg" alt="" />
+          <img src="/photos/DSC03824.jpg" alt="" />
+          <img src="/photos/DSC04074.jpg" alt="" />
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-copy">
+          <h1>Create a Business<br />and Life You <span class="love">Love</span></h1>
+        </div>
+        <a class="hero-arrow" href="#training" aria-label="Scroll to free training">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+        </a>
+        <button class="watch-video" type="button" data-open="video-modal">
+          <span class="play-dot" aria-hidden="true"></span>
+          Watch Video
+        </button>
+      </section>
+
+      <section class="training" id="training">
+        <div class="training-copy">
+          <p class="eyebrow">Free audio</p>
+          <h2>Learn How to Get Anything You Want</h2>
+          <p>Listen to this free audio and learn the 3 steps that can change your life, fast.</p>
+        </div>
+        <form class="training-form" id="training-form">
+          <label class="sr-only" for="training-email">Email</label>
+          <input id="training-email" name="email" type="email" placeholder="Your email" autocomplete="email" required />
+          <button class="btn btn-dark" type="submit">Send Me the Audio</button>
+          <p class="form-note" id="training-note" hidden>You’re on the list. Check your inbox for the free audio.</p>
+          <p class="form-error" id="training-error" hidden>Please enter a valid email address.</p>
+        </form>
+      </section>
+
+      <section class="intro" id="hey">
+        <div class="intro-copy">
+          <p class="eyebrow">Heya!</p>
+          <h2>I’m<br />Marie.</h2>
+          <p>
+            My hunch is someone you trust mentioned my name, or you stumbled upon one of my videos, quotes or articles online.
+            Whatever path you took, I’m really glad you’re here. This site is full of incredible resources and ideas that can help you change your life
+            (not kidding!). Here’s a quick lay of the land so you can find what you’re looking for and we can start something beautiful together.
+          </p>
+          <a class="btn btn-dark" href="#tools">Learn More</a>
+        </div>
+        <div class="intro-photo">
+          <img src="/photos/DSC03836.jpg" alt="Portrait at the cafe table" />
+        </div>
+      </section>
+
+      <section class="press" aria-labelledby="press-title">
+        <h2 id="press-title">You Might Have Seen Me On</h2>
+        <ul class="press-logos">
+          <li class="logo-forbes">Forbes</li>
+          <li class="logo-nyt"><span>The</span> New York Times</li>
+          <li class="logo-goop">goop</li>
+          <li class="logo-today"><span class="today-sun" aria-hidden="true"></span>TODAY</li>
+          <li class="logo-oprah">Oprah</li>
+          <li class="logo-bazaar">BAZAAR</li>
+          <li class="logo-bbc">BBC</li>
+          <li class="logo-parade">Parade</li>
+          <li class="logo-success">SUCCESS</li>
+        </ul>
+      </section>
+
+      <section class="offer" id="tools">
+        <article class="offer-card" id="timegenius">
+          <div class="offer-copy">
+            <p class="eyebrow">Time Genius</p>
+            <h2>Everything You Need to Take Back Control Over Your Time, Attention, And Life — Guaranteed.</h2>
+            <p>
+              Time Genius isn’t another calendar app or productivity hack. It’s a neuroscience-backed system that rewires how you think about time — so you can drop what doesn’t matter, protect what does, and finally stop giving everyone else the best of you.
+            </p>
+            <div class="offer-actions">
+              <a class="btn btn-tg" href="#training">Take Back My Time</a>
+              <a class="btn btn-outline btn-outline-tg" href="#stories">Success Stories</a>
+            </div>
+          </div>
+          <div class="offer-visual tg-visual" aria-hidden="true">
+            <div class="device device-laptop">
+              <img src="/photos/DSC03941.jpg" alt="" />
+              <span>Time Genius</span>
+            </div>
+            <div class="device device-tablet">
+              <img src="/photos/DSC04673.jpg" alt="" />
+            </div>
+            <div class="device device-phone">
+              <img src="/photos/DSC03824.jpg" alt="" />
+            </div>
+            <div class="book-stack">
+              <i></i><i></i><i></i>
+            </div>
+          </div>
+        </article>
+
+        <article class="offer-card" id="bschool">
+          <div class="offer-copy">
+            <p class="eyebrow">B-School</p>
+            <h2>Start Making Money Faster — Without Years of Trial and Error</h2>
+            <p>
+              B-School is the step-by-step profit system that’s helped 80,000+ entrepreneurs get clients faster, close sales with confidence, and start earning sooner. Six core modules. 33+ video lessons. Plus custom AI tools built into the program to make everything faster and easier.
+            </p>
+            <div class="offer-actions">
+              <a class="btn btn-bs" href="#training">Show Me the Profit System</a>
+              <a class="btn btn-outline btn-outline-bs" href="#stories">Success Stories</a>
+            </div>
+          </div>
+          <div class="offer-visual bs-visual" aria-hidden="true">
+            <div class="device device-monitor">
+              <img src="/photos/DSC04142.jpg" alt="" />
+              <span>Welcome to B-School</span>
+            </div>
+            <div class="device device-laptop laptop-low">
+              <img src="/photos/DSC03910.jpg" alt="" />
+            </div>
+            <div class="device device-phone phone-low">
+              <img src="/photos/DSC04053.jpg" alt="" />
+            </div>
+            <div class="product-book bs-book">
+              <strong>B-School</strong>
+              <span>Profit system</span>
+            </div>
+            <div class="notebook"></div>
+          </div>
+        </article>
+
+        <article class="offer-card" id="copycure">
+          <div class="offer-copy">
+            <p class="eyebrow">Copy Cure</p>
+            <h2>Write Words That Make You Money</h2>
+            <p>
+              Copy Cure teaches you to write words that actually sell — so your emails get opened, your pages convert, and your ideas finally land the way they sound in your head. It’s the system behind $100M in student revenue, bestselling books, TED talks, and sold-out courses.
+            </p>
+            <div class="offer-actions">
+              <a class="btn btn-cc" href="#training">Write Words That Sell</a>
+              <a class="btn btn-outline btn-outline-cc" href="#stories">Success Stories</a>
+            </div>
+          </div>
+          <div class="offer-visual cc-visual" aria-hidden="true">
+            <div class="blob blob-pink"></div>
+            <div class="blob blob-yellow"></div>
+            <img class="cc-photo" src="/photos/DSC03951.jpg" alt="" />
+            <div class="paper paper-back">How To Create A Tagline That Sells</div>
+            <div class="paper paper-front">
+              <span>Copy Cure</span>
+              <strong>Words that sell</strong>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="media-band" id="marietv">
+        <div class="media-photo">
+          <img src="/photos/DSC03939.jpg" alt="Smiling portrait by the window" />
+        </div>
+        <div class="media-copy">
+          <p class="eyebrow">Watch and learn</p>
+          <h2>Watch it. Listen to it. <em>Love it.</em></h2>
+          <p class="media-stat">122 million views. 1 million subscribers. Hundreds of episodes — and counting.</p>
+          <p>
+            MarieTV is the award-winning show with straight-talk advice on business, creativity, and building a life you love. Watch on YouTube or take it with you as a podcast — same great content, your choice of format.
+          </p>
+          <div class="offer-actions">
+            <a class="btn btn-dark" href="#latest">Watch On YouTube</a>
+            <a class="btn btn-outline" href="#podcast">Listen on Apple</a>
+            <a class="btn btn-outline" href="#podcast">Listen on Spotify</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="book" id="book">
+        <div class="book-cover" aria-hidden="true">
+          <p>Instant #1 New York Times bestseller</p>
+          <h3>Everything<br />Is<br />Figureoutable</h3>
+          <span>Marie Forleo</span>
+        </div>
+        <div class="book-copy">
+          <p class="eyebrow">Instant #1 New York Times best seller</p>
+          <h2>Everything Is Figureoutable</h2>
+          <p>
+            It’s more than just a fun phrase to say. It’s a philosophy of relentless optimism. A mindset. A mantra. A conviction. Most important, it’s about to make you unstoppable. Everything is Figureoutable is now available in 32 languages.
+          </p>
+          <a class="btn btn-dark" href="#training">Tell Me Everything</a>
+        </div>
+      </section>
+
+      <section class="podcast" id="podcast">
+        <div class="podcast-copy">
+          <p class="eyebrow">The podcast</p>
+          <h2>The Marie Forleo Podcast</h2>
+          <p>
+            Named by Oprah as a thought leader for the next generation and owner of one of Inc.’s 500 fastest growing companies, the goal is to help you become the person you most want to be. Conversations share actionable strategies for greater happiness, success, motivation, creativity, productivity, love, health, contribution, and fulfillment — often with a lot of laughs.
+          </p>
+          <p class="listen-label">Listen on:</p>
+          <div class="listen-row">
+            <span>Spotify</span>
+            <span>Apple Podcasts</span>
+            <span>Pandora</span>
+            <span>Pocket Casts</span>
+            <span>Castbox</span>
+          </div>
+        </div>
+        <div class="podcast-photo">
+          <img src="/photos/DSC04013.jpg" alt="Listening and talking at the cafe" />
+        </div>
+      </section>
+
+      <section class="latest" id="latest">
+        <div class="latest-photo">
+          <img src="/photos/DSC04142.jpg" alt="Walking through the cafe with a drink" />
+        </div>
+        <div class="latest-list">
+          <h2>The Latest</h2>
+          <article>
+            <p class="ep"># 509</p>
+            <h3>The REAL Reason You Feel Lost in Life (&amp; What to Do Next)</h3>
+            <button class="play-btn" type="button" data-episode="The REAL Reason You Feel Lost in Life" aria-label="Play episode 509"></button>
+          </article>
+          <article>
+            <p class="ep"># 571</p>
+            <h3>How to Finish Rich in ANY Economy with David Bach</h3>
+            <button class="play-btn" type="button" data-episode="How to Finish Rich in ANY Economy with David Bach" aria-label="Play episode 571"></button>
+          </article>
+          <article>
+            <p class="ep"># 469</p>
+            <h3>Perimenopause Brain Fog &amp; Fatigue? What Doctors Aren’t Telling You</h3>
+            <button class="play-btn" type="button" data-episode="Perimenopause Brain Fog and Fatigue" aria-label="Play episode 469"></button>
+          </article>
+          <article>
+            <p class="ep"># 465</p>
+            <h3>The ONE Thing Every Caregiver Needs to Survive | Emma Heming Willis</h3>
+            <button class="play-btn" type="button" data-episode="The ONE Thing Every Caregiver Needs to Survive" aria-label="Play episode 465"></button>
+          </article>
+          <article>
+            <p class="ep"># 462</p>
+            <h3>How Anastasia Soare Turned Rejection Into a Billion-Dollar Business</h3>
+            <button class="play-btn" type="button" data-episode="How Anastasia Soare Turned Rejection Into a Billion-Dollar Business" aria-label="Play episode 462"></button>
+          </article>
+          <a class="text-link" href="#latest">View All Episodes</a>
+        </div>
+      </section>
+
+      <section class="stories" id="stories">
+        <p class="eyebrow center">Our students get results</p>
+        <h2>Will You Be The Next Success Story?</h2>
+        <div class="story-grid">
+          <figure>
+            <img src="/photos/DSC03941.jpg" alt="" />
+            <blockquote>“I’ve not only received 50% more engagement writing and sharing with my voice, but I also had a $25,000 launch thanks to The Copy Cure.”</blockquote>
+            <figcaption>Copy Cure student story</figcaption>
+          </figure>
+          <figure>
+            <img src="/photos/DSC04074.jpg" alt="" />
+            <blockquote>“I have clients every week and my business is just starting. I’m now making 400% more money, consistently, than I was when I first started B-School.”</blockquote>
+            <figcaption>B-School student story</figcaption>
+          </figure>
+          <figure>
+            <img src="/photos/DSC04053.jpg" alt="" />
+            <blockquote>“Her videos gave me the push to take the steps in the direction of my dreams.”</blockquote>
+            <figcaption>MarieTV viewer story</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guests" aria-labelledby="guests-title">
+        <h2 id="guests-title">Conversations worth staying for</h2>
+        <div class="guest-grid">
+          <figure><img src="/photos/DSC03824.jpg" alt="Portrait by the window" /><figcaption>Portrait by the window</figcaption></figure>
+          <figure><img src="/photos/DSC03910.jpg" alt="Conversation at the table" /><figcaption>Conversation at the table</figcaption></figure>
+          <figure><img src="/photos/DSC04007.jpg" alt="A quiet moment together" /><figcaption>A quiet moment together</figcaption></figure>
+          <figure><img src="/photos/DSC04068.jpg" alt="Talking by the window" /><figcaption>Talking by the window</figcaption></figure>
+          <figure><img src="/photos/DSC04114.jpg" alt="A hug on the sofa" /><figcaption>A hug on the sofa</figcaption></figure>
+          <figure><img src="/photos/DSC03870.jpg" alt="The cafe counter" /><figcaption>The cafe counter</figcaption></figure>
+          <figure><img src="/photos/DSC04076.jpg" alt="Sitting together on the bench" /><figcaption>Sitting together</figcaption></figure>
+          <figure><img src="/photos/DSC03951.jpg" alt="A playful portrait" /><figcaption>A playful portrait</figcaption></figure>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-signup">
+        <h2>Become an MF Insider</h2>
+        <p>Sign up for exclusive content, emails, and things that aren’t shared anywhere else.</p>
+        <form id="insider-form">
+          <label class="sr-only" for="insider-email">Email</label>
+          <input id="insider-email" name="email" type="email" placeholder="Email address" autocomplete="email" required />
+          <button class="btn btn-lime" type="submit">Sign Up</button>
+        </form>
+        <p class="form-note" id="insider-note" hidden>Thanks. You’re on the insider list.</p>
+        <p class="form-error" id="insider-error" hidden>Please enter a valid email address.</p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <p class="logo logo-light">Marie Forleo</p>
+          <p>Create a business and life you love.</p>
+        </div>
+        <div>
+          <h3>Company</h3>
+          <a href="#hey">New Here?</a>
+          <a href="#tools">Free Tools</a>
+          <a href="#stories">Success Stories</a>
+          <a href="#hey">About</a>
+          <a href="#marietv">MarieTV</a>
+          <a href="#podcast">Podcast</a>
+        </div>
+        <div>
+          <h3>Shop</h3>
+          <a href="#bschool">B-School</a>
+          <a href="#copycure">The Copy Cure</a>
+          <a href="#timegenius">Time Genius</a>
+          <a href="#book">Everything Is Figureoutable</a>
+        </div>
+        <div>
+          <h3>Need Help?</h3>
+          <a href="#training">Free Training</a>
+          <a href="#latest">The Latest</a>
+          <a href="#top">Back to top</a>
+        </div>
+      </div>
+      <div class="footer-legal">
+        <span>Terms</span>
+        <span>Privacy</span>
+        <span>Cookie Policy</span>
+        <span>Support</span>
+        <span>© 2026 Marie Forleo International</span>
+      </div>
+    </footer>
+
+    <div class="modal" id="video-modal" hidden>
+      <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="video-title">
+        <button class="modal-close" type="button" data-close aria-label="Close">×</button>
+        <h2 id="video-title">Watch Video</h2>
+        <p id="video-copy">A few moments from the photos on this page.</p>
+        <div class="modal-photos">
+          <img src="/photos/DSC03824.jpg" alt="" />
+          <img src="/photos/DSC03941.jpg" alt="" />
+          <img src="/photos/DSC04142.jpg" alt="" />
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
