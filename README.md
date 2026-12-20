@@ -1,4 +1,4 @@
-# Marie Forleo homepage recreation
+# Natalie Glebova homepage recreation
 
 A homepage styled after [marieforleo.com](https://www.marieforleo.com/), built with plain HTML, CSS, and JavaScript on Vite. The photos come from the shared Google Drive folder and live in `public/photos/`.
 
